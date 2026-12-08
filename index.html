@@ -12,6 +12,8 @@
 <meta property="og:title" content="محمد حسام العزام — مشاريع الذكاء الاصطناعي">
 <meta property="og:description" content="تسعة مشاريع مفتوحة المصدر: تنسيق نماذج، ذاكرة وكلاء، استعادة فشل، توجيه نماذج، استعادة بيانات، وتشخيص أعطال.">
 <meta property="og:url" content="https://azzammohammadalazzam4-maker.github.io/">
+<meta property="og:image" content="https://azzammohammadalazzam4-maker.github.io/assets/nexus-ai.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root { --bg:#0b0f14; --card:#121a22; --line:#1f2b36; --txt:#e7eef5; --dim:#93a4b4; --acc:#4dd4ac; }
   * { box-sizing:border-box; }
@@ -23,6 +25,8 @@
   .lang { color:var(--dim); font-size:14px; direction:ltr; text-align:right; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; margin-top:36px; }
   article { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  article img { width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; display:block;
+                border:1px solid var(--line); border-radius:10px; margin:0 0 14px; background:#0b0f14; }
   article h2 { font-size:18px; margin:0 0 10px; }
   article h2 a { color:var(--acc); text-decoration:none; }
   article h2 a:hover { text-decoration:underline; }
@@ -44,46 +48,55 @@
 
   <section class="grid">
     <article>
+      <img src="assets/nexus-ai.jpg" alt="NEXUS AI — محرك تنسيق نماذج الذكاء الاصطناعي" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/NEXUS-AI">NEXUS AI</a></h2>
       <p>محرك تنسيق نماذج ذكاء اصطناعي: مزوّدون محليون وسحابيون، موجّه تكيّفي، مخطط مهام، ذاكرة، وتحقق — بواجهة API وCLI وSDK ولوحة تحكم.</p>
       <div class="meta"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">MCP</span><span class="tag mit">MIT</span></div>
     </article>
     <article>
+      <img src="assets/nexus-code.jpg" alt="NEXUS CODE — منصة هندسة برمجيات ذاتية" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/NEXUS-CODE">NEXUS CODE</a></h2>
       <p>منصة هندسة برمجيات ذاتية: توجيه بين عدة مزوّدين، تنسيق وكلاء (معماري، مخطط، مطوّر، باحث، مصحح)، وتنفيذ آمن بسياسات صلاحيات.</p>
       <div class="meta"><span class="tag">Python</span><span class="tag">TypeScript SDK</span><span class="tag mit">MIT</span></div>
     </article>
     <article>
+      <img src="assets/mi-memory.jpg" alt="MI-Memory — ذاكرة دائمة مشتركة بين وكلاء البرمجة" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/MI-Memory">MI-Memory</a></h2>
       <p>ذاكرة دائمة مشتركة بين وكلاء البرمجة: معمارية، قرارات، خبرات، وحلول مؤكدة — عبر REST وSDK وCLI وبروتوكول MCP، تعمل أوفلاين.</p>
       <div class="meta"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">MCP</span><span class="tag mit">MIT</span></div>
     </article>
     <article>
+      <img src="assets/mi-recovery.jpg" alt="MI-Recovery — كشف فشل الوكلاء والإصلاح الآمن" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/MI-Recovery">MI-Recovery</a></h2>
       <p>كشف فشل وكلاء البرمجة وإصلاح آمن: تسجيل الأحداث، كشف الحلقات والانحدارات، نقاط استرجاع Git، وتحقق من الإصلاح في worktree معزول.</p>
       <div class="meta"><span class="tag">Python</span><span class="tag">Git worktrees</span><span class="tag mit">MIT</span></div>
     </article>
     <article>
+      <img src="assets/mi-router.jpg" alt="MI-Router — توجيه الطلبات لأصغر نموذج قادر" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/MI-Router">MI-Router</a></h2>
       <p>موجّه نماذج ذكي: يصنّف الطلب ويختار أصغر نموذج قادر على تنفيذه، مع fallback وحدود ميزانية وتحليلات تكلفة حقيقية.</p>
       <div class="meta"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag mit">MIT</span></div>
     </article>
     <article>
+      <img src="assets/datarescue.jpg" alt="DataRescue — استعادة وإعادة بناء البيانات" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/DataRescue">DataRescue</a></h2>
       <p>منصة استعادة وإعادة بناء بيانات وسلامة تخزين تعمل محلياً، مكتوبة بـ Rust.</p>
       <div class="meta"><span class="tag">Rust</span><span class="tag mit">MIT</span></div>
     </article>
     <article>
+      <img src="assets/pshe-studio.jpg" alt="PSHE Studio — استدلال مخزَّن على القرص" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/PSHE-Studio">PSHE Studio</a></h2>
       <p>نموذج تجريبي للاستدلال المخزَّن على القرص: بثّ Safetensors، أدوات GGUF، ضمانات استقرار، وواجهة دردشة ثنائية اللغة.</p>
       <div class="meta"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">GGUF</span><span class="tag mit">MIT</span></div>
     </article>
     <article>
+      <img src="assets/roottrace.jpg" alt="ROOTTRACE — تشخيص الأعطال وتحليل السبب الجذري" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/ROOTTRACE">ROOTTRACE</a></h2>
       <p>تشخيص أعطال البرمجيات وتحليل السبب الجذري محلياً.</p>
       <div class="meta"><span class="tag">Rust</span><span class="tag mit">MIT</span></div>
     </article>
     <article>
+      <img src="assets/git-pulse.jpg" alt="git-pulse — ملخصات commits وسجلات تغيير" width="1392" height="752" loading="lazy" decoding="async">
       <h2><a href="https://github.com/azzammohammadalazzam4-maker/git-pulse">git-pulse</a></h2>
       <p>توليد سجلات تغيير وملخصات commits مدعومة بالذكاء الاصطناعي لمستودعات Git.</p>
       <div class="meta"><span class="tag">TypeScript</span><span class="tag mit">MIT</span></div>
