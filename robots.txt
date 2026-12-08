@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azzammohammadalazzam4-maker.github.io/sitemap.xml
